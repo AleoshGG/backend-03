@@ -17,6 +17,7 @@ async function bootstrap() {
     logger.log(`Web server is running on http://localhost:${port}`);
   } catch (error) {
     logger.error('Error starting web server', error);
+    console.log("Hola esto solo es de prueba");
   }
 }
 bootstrap();
